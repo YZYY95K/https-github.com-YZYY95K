@@ -1,0 +1,43 @@
+[project]
+name = "stock-ai-assistant"
+version = "1.0.0"
+description = "基于AI多智能体的股票分析桌面应用 - 专为散户打造"
+authors = [
+    {name = "Stock AI Assistant"}
+]
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+
+dependencies = [
+    "httpx>=0.25.0",
+    "python-dotenv>=1.0.0",
+    "streamlit>=1.28.0",
+    "PyQt5>=5.15.0",
+    "pandas>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+]
+
+[project.scripts]
+stock-ai = "stock_ai_assistant.cli:main"
+stock-web = "stock_ai_assistant.web_app:main"
+stock-desktop = "stock_ai_assistant.desktop_app:main"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["stock_ai_assistant", "stock_ai_assistant.agents", "stock_ai_assistant.data"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+
+[tool.ruff]
+line-length = 120

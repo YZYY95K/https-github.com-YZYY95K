@@ -1,0 +1,4 @@
+[console_scripts]
+stock-ai = stock_ai_assistant.cli:main
+stock-desktop = stock_ai_assistant.desktop_app:main
+stock-web = stock_ai_assistant.web_app:main

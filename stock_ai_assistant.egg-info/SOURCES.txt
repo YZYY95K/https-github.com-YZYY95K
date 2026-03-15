@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+stock_ai_assistant/__init__.py
+stock_ai_assistant/cache.py
+stock_ai_assistant/cli.py
+stock_ai_assistant/config.py
+stock_ai_assistant/desktop_app.py
+stock_ai_assistant/portfolio.py
+stock_ai_assistant/web_app.py
+stock_ai_assistant.egg-info/PKG-INFO
+stock_ai_assistant.egg-info/SOURCES.txt
+stock_ai_assistant.egg-info/dependency_links.txt
+stock_ai_assistant.egg-info/entry_points.txt
+stock_ai_assistant.egg-info/requires.txt
+stock_ai_assistant.egg-info/top_level.txt
+stock_ai_assistant/agents/__init__.py
+stock_ai_assistant/data/stock_data.py

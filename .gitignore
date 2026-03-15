@@ -1,0 +1,32 @@
+# 忽略文件
+
+# 依赖目录
+.venv/
+
+# 环境配置文件
+.env
+
+# 构建输出
+dist/
+build/
+*.spec
+
+# IDE文件
+.vscode/
+.idea/
+
+# 缓存文件
+__pycache__/
+*.pyc
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.temp
+
+# 其他
+*.swp
+*.swo
+*~
